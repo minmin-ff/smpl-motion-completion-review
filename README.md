@@ -4,4 +4,4 @@ Anonymous review release for fall recognition under simulated temporal and RGB f
 
 The full source tree, fixed split, aggregate result artifacts, and reproduction notes are provided in `smpl_motion_completion_anonymous_source.zip`. Raw datasets, licensed SMPL assets, checkpoints, and cached sequences are excluded. Original dataset links and access conditions are documented inside the archive.
 
-During double-anonymous review, please use the anonymous link supplied in the manuscript rather than this canonical repository URL.
+To preserve double-anonymous review, this author-identifying canonical repository URL is supplied through the separate title page rather than the anonymous manuscript.
